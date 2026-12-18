@@ -1,0 +1,19 @@
+﻿# Python virtual environment & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.class
+.ipynb_checkpoints/
+
+# Raw data & local binary warehouse (reproducible via src/)
+data/raw/*.csv
+data/processed/*.duckdb
+data/processed/*.duckdb.wal
+
+# Temporary & OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+pending.pbix
